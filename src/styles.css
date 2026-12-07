@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Inter+Tight:wght@400;500;600&display=swap");
+
+:root {
+  --paper: #fbf9f4;
+  --ink: #1d1d1b;
+  --soft: #66655f;
+  --line: #e5e0d2;
+  --hl: #ffe27a;
+  --red: #c4351f;
+  --blue: #2a5fc4;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.5; }
+.page { max-width: 880px; margin: 0 auto; padding: 48px 20px 64px; }
+.kicker { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--soft); font-weight: 600; }
+h1 { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: clamp(52px, 10vw, 96px); line-height: 0.95; margin: 0 0 14px; letter-spacing: -0.03em; }
+h2 { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 24px; margin: 0; }
+.lede { font-family: "Newsreader", Georgia, serif; font-size: 21px; line-height: 1.45; color: #3b3a36; max-width: 58ch; margin: 0 0 30px; }
+
+button { font: inherit; font-size: 14px; font-weight: 500; padding: 9px 16px; border-radius: 8px; border: 1px solid var(--ink); background: var(--ink); color: #fff; cursor: pointer; }
+button.ghost, .chip { background: transparent; color: var(--ink); border-color: var(--line); }
+.chip { padding: 4px 12px; border-radius: 999px; font-size: 13px; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+:focus-visible { outline: 3px solid #e1a329; outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.samples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; font-size: 14px; color: var(--soft); }
+textarea { width: 100%; padding: 16px 18px; font-family: "Newsreader", Georgia, serif; font-size: 18px; line-height: 1.55; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 10px; resize: vertical; }
+.toolbar { display: flex; gap: 8px; margin-top: 10px; }
+
+.scores { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 10px; margin: 28px 0; }
+.score { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 2px; align-content: start; }
+.score.main { background: var(--ink); color: #fff; border-color: var(--ink); }
+.score .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; opacity: 0.65; }
+.score b { font-family: "Newsreader", Georgia, serif; font-weight: 600; font-size: 28px; line-height: 1.15; }
+.score small { font-size: 12.5px; opacity: 0.75; }
+
+.review { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; }
+.rhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.key { list-style: none; display: flex; gap: 14px; margin: 0; padding: 0; font-size: 13px; }
+.marked { font-family: "Newsreader", Georgia, serif; font-size: 19px; line-height: 1.75; white-space: pre-wrap; }
+.sentence.long { background: var(--hl); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+mark { background: transparent; color: inherit; }
+mark.sentence.long { background: var(--hl); padding: 0 3px; }
+mark.jargon { border-bottom: 2px solid var(--red); cursor: help; }
+mark.passive { text-decoration: underline wavy var(--blue); text-underline-offset: 4px; cursor: help; }
+.counts { margin: 14px 0 0; font-size: 13px; color: var(--soft); }
+
+.fixes { margin-top: 24px; }
+.fixes h2 { margin-bottom: 12px; }
+.longs { margin: 0 0 18px; padding-left: 22px; display: grid; gap: 12px; }
+.longs .q { font-family: "Newsreader", Georgia, serif; font-size: 17px; margin: 0; }
+.longs .m { margin: 2px 0 0; font-size: 13.5px; color: var(--soft); }
+.swaps { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.swaps li { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; }
+.swaps s { color: var(--red); text-decoration-thickness: 1.5px; } .swaps span { color: var(--soft); margin: 0 2px; }
+
+footer { margin-top: 36px; font-size: 13px; color: var(--soft); max-width: 70ch; }
+@media (max-width: 720px) { .scores { grid-template-columns: 1fr 1fr; } .score.main { grid-column: 1 / -1; } }
