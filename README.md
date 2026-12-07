@@ -1,5 +1,7 @@
 # Plainly
 
+## URL: https://plainly-murex.vercel.app/
+
 A plain-language checker for the documents that affect people's lives: contracts, tenancy letters, clinic notices, benefits forms and insurance terms.
 
 Paste text and Plainly highlights sentences that are too long, words that have simpler alternatives, and possible passive voice. It scores overall readability, lists what to fix first, and can swap complex words for plain ones in one click.
